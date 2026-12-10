@@ -12,7 +12,7 @@ The directory excludes pre-seed-only companies, closed businesses, absorbed bran
 
 <br>
 
-Directory reviewed: 21 August 2026 · Latest addition checked: 11 November 2026 · Shared company details synchronized with the jobs tracker: 20 November 2026.
+Directory reviewed: 21 August 2026 · Latest addition checked: 11 November 2026 · Shared company details synchronized with the jobs tracker: 10 December 2026.
 
 Curated by Gleb Melnikov. Reach me on [LinkedIn](https://www.linkedin.com/in/melnikovgleb/) or [X/Twitter](https://x.com/hleb_gleb_) with questions or corrections.
 
@@ -24,7 +24,7 @@ Curated by Gleb Melnikov. Reach me on [LinkedIn](https://www.linkedin.com/in/mel
 
 | List | What it covers |
 | --- | --- |
-| [AI PM roles in Germany](AI_PM_ROLES_IN_GERMANY.md) | The single jobs tracker: 103 roles across 56 companies, covering local, Germany-remote, EMEA-remote, and global-remote work. Many employers are not Berlin startups; see that file's inclusion note. |
+| [AI PM roles in Germany](AI_PM_ROLES_IN_GERMANY.md) | The single jobs tracker: 98 roles across 51 companies, covering local, Germany-remote, EMEA-remote, and global-remote work. Many employers are not Berlin startups; see that file's inclusion note. |
 
 ## How to read an entry
 
@@ -128,7 +128,7 @@ Job counts can go out of date quickly. Check the linked careers page before appl
   👥 1,000+ · 💰 [Series C, €1.7bn at an €11.7bn post-money valuation (2025)](https://mistral.ai/fr/news/mistral-ai-raises-1-7-b-to-accelerate-technological-progress-with-ai/) · 💼 [237](https://jobs.ashbyhq.com/mistral.ai)
 
 **[n8n](https://n8n.io)**: Workflow-automation platform combining integrations, code, and AI agents.<br>
-  👥 260+ · 💰 [Series C, $180m; $240m total funding (2025)](https://blog.n8n.io/series-c/) · 💼 [68](https://jobs.ashbyhq.com/n8n)
+  👥 260+ · 💰 [Series C, $180m; $240m total funding (2025)](https://blog.n8n.io/series-c/) · 💼 [87](https://jobs.ashbyhq.com/n8n)
 
 **[Nota AI](https://www.nota.ai)**: Model-compression and edge-AI optimization software for constrained hardware.<br>
   👥 201–500 · 💰 Series C, $19.9m (2023) · 💼 ~[openings](https://www.linkedin.com/jobs/search/?keywords=Nota%20AI&location=Berlin%2C%20Germany)
@@ -143,7 +143,7 @@ Job counts can go out of date quickly. Check the linked careers page before appl
   👥 11–50 · 💰 Series A, $130m (2026) · 💼 ~[openings](https://www.linkedin.com/jobs/search/?keywords=Prime%20Intellect&location=Berlin%2C%20Germany)
 
 **[Prior Labs](https://priorlabs.ai)**: Foundation models for tabular data, built around the TabPFN research line.<br>
-  👥 40+ · 💰 [Independent SAP-backed AI lab since July 2026; €1bn+ backing over four years](https://priorlabs.ai/blog-posts/priorlabs-sap) · 💼 [24](https://jobs.ashbyhq.com/prior-labs)
+  👥 40+ · 💰 [Independent SAP-backed AI lab since July 2026; €1bn+ backing over four years](https://priorlabs.ai/blog-posts/priorlabs-sap) · 💼 [28](https://jobs.ashbyhq.com/prior-labs)
 
 **[Qdrant](https://qdrant.tech)**: Open-source vector database and managed retrieval infrastructure for AI applications.<br>
   👥 ~147 · 💰 Series B, $50m (2026) · 💼 [1](https://www.linkedin.com/company/qdrant/jobs/)
@@ -152,7 +152,7 @@ Job counts can go out of date quickly. Check the linked careers page before appl
   👥 ~110 · 💰 [Series C, $30m (2024)](https://www.linkedin.com/posts/rasa_correcting-and-replacing-rasa-raises-30-activity-7163493729637494785-ZZMW) · 💼 [3](https://jobs.ashbyhq.com/Rasa)
 
 **[Snowflake](https://www.snowflake.com)**: Cloud data and AI platform for analytics, machine learning, and real-time applications; [Berlin product team](https://jobs.ashbyhq.com/snowflake/e90e34f4-9746-483d-8d53-c3d297e06ff9).<br>
-  👥 Not rechecked · 💰 Public company (NYSE: SNOW) · 💼 [379](https://jobs.ashbyhq.com/snowflake)
+  👥 Not rechecked · 💰 Public company (NYSE: SNOW) · 💼 [399](https://jobs.ashbyhq.com/snowflake)
 
 **[Superduper](https://superduper.io)**: Open-source framework for building AI applications directly on enterprise data.<br>
   👥 ~6 · 💰 Seed, $1.77m
@@ -161,7 +161,7 @@ Job counts can go out of date quickly. Check the linked careers page before appl
   👥 1,500+ · 💰 [Superhuman Mail acquired by Grammarly; amount undisclosed (2025)](https://blog.superhuman.com/superhuman-is-being-acquired-by-grammarly/) · 💼 [73](https://jobs.ashbyhq.com/superhuman%20platform%20inc)
 
 **[Synthesia](https://www.synthesia.io)**: Enterprise generative-video platform with AI avatars, voices, and localization.<br>
-  👥 500+ · 💰 [Series E, $200m at a $4bn valuation (2026)](https://www.synthesia.io/post/series-e-200-million-4-billion-valuation-future-work) · 💼 [27](https://jobs.ashbyhq.com/synthesia)
+  👥 500+ · 💰 [Series E, $200m at a $4bn valuation (2026)](https://www.synthesia.io/post/series-e-200-million-4-billion-valuation-future-work) · 💼 [21](https://jobs.ashbyhq.com/synthesia)
 
 **[TextCortex](https://textcortex.com)**: Customizable enterprise writing and knowledge assistant powered by language models.<br>
   👥 11–50 · 💰 Seed, $5m (2022) · 💼 ~[openings](https://www.linkedin.com/jobs/search/?keywords=TextCortex&location=Berlin%2C%20Germany)
@@ -177,7 +177,7 @@ Job counts can go out of date quickly. Check the linked careers page before appl
   👥 ~34 · 💰 Seed, $5m (2024) · 💼 [1](https://www.linkedin.com/company/akirolabs/jobs/)
 
 **[Alpas](https://alpas.ai)**: AI supplier discovery and intelligence for industrial procurement teams.<br>
-  👥 ~32 · 💰 Seed, €5m (2022) · 💼 [4](https://www.linkedin.com/company/alpas-ai/jobs/)
+  👥 ~32 · 💰 Seed, €5m (2022) · 💼 [4](https://alpas-gmbh.jobs.personio.de/)
 
 **[Beam AI](https://beam.ai)**: Agentic automation platform for running repeatable enterprise workflows.<br>
   👥 51–200 · 💰 Series A, $11m (2024) · 💼 ~[openings](https://www.linkedin.com/jobs/search/?keywords=Beam%20AI&location=Berlin%2C%20Germany)
@@ -192,13 +192,13 @@ Job counts can go out of date quickly. Check the linked careers page before appl
   👥 201–500 · 💰 Series B, $66m (2021) · 💼 ~[openings](https://www.linkedin.com/jobs/search/?keywords=BRYTER&location=Berlin%2C%20Germany)
 
 **[CANDIS](https://www.candis.io)**: AI-assisted invoice capture, approval, and accounting workflows for finance teams.<br>
-  👥 51–200 · 💰 Series C, €16m (2022) · 💼 [3](https://jobs.candis.io/jobs)
+  👥 51–200 · 💰 Series C, €16m (2022) · 💼 [2](https://jobs.candis.io/jobs)
 
 **[Cogram](https://www.cogram.com)**: AI meeting assistant that produces notes, actions, and structured project documentation.<br>
   👥 11–50 · 💰 Seed, $3m · 💼 ~[openings](https://www.linkedin.com/jobs/search/?keywords=Cogram&location=Berlin%2C%20Germany)
 
 **[Cortea](https://www.cortea.ai)**: Helps audit and assurance firms use AI to check quality and manage evidence.<br>
-  👥 ~19 · 💰 [Seed, €12m (2026)](https://www.cortea.ai/blog/cortea-raises-12-mil-to-improve-audit-quality-with-ai) · 💼 [10](https://jobs.ashbyhq.com/cortea)
+  👥 ~19 · 💰 [Seed, €12m (2026)](https://www.cortea.ai/blog/cortea-raises-12-mil-to-improve-audit-quality-with-ai) · 💼 [11](https://jobs.ashbyhq.com/cortea)
 
 **[Datarade](https://datarade.ai)**: Marketplace and discovery platform for commercial data used in analytics and AI.<br>
   👥 ~7 · 💰 Series A, €7m (2022)
@@ -259,13 +259,13 @@ Job counts can go out of date quickly. Check the linked careers page before appl
   👥 ~77 · 💰 [Series A, $20m (2022)](https://www.hello-charles.com/about/) · 💼 [3](https://job-boards.greenhouse.io/charles)
 
 **[Choco](https://choco.com)**: AI order and voice agents that turn emails, messages, images, and calls into ERP-ready food-distribution orders.<br>
-  👥 201–500 · 💰 Series B, $111m (2022); $300m+ total · 💼 [6](https://jobs.ashbyhq.com/choco)
+  👥 201–500 · 💰 Series B, $111m (2022); $300m+ total · 💼 [4](https://choco.careers.hibob.com/jobs)
 
 **[DialogShift](https://www.dialogshift.com)**: Generative-AI chat and voice assistants for hotels and hospitality groups.<br>
   👥 51–200 · 💰 Growth financing, €20m (2025) · 💼 ~[openings](https://www.linkedin.com/jobs/search/?keywords=DialogShift&location=Berlin%2C%20Germany)
 
 **[Fin / Intercom](https://fin.ai)**: AI customer-agent and helpdesk platform for resolving support conversations across channels.<br>
-  👥 1,000+ · 💰 Venture debt, $250m (2026); established private scaleup · 💼 [111](https://job-boards.greenhouse.io/intercom)
+  👥 1,000+ · 💰 [Acquired by Salesforce (September 2026)](https://www.salesforce.com/news/press-releases/2026/09/10/salesforce-completes-acquisition-of-fin/) · 💼 [132](https://job-boards.greenhouse.io/intercom)
 
 **[honeysales](https://www.honeysales.io)**: Agentic sales operating system that researches prospects and runs personalized outbound workflows.<br>
   👥 11–50 · 💰 [Seed, €2.5m (2023)](https://9177093.fs1.hubspotusercontent-eu1.net/hubfs/9177093/YPOG%20Deal%20Update_Current%20Transactions_April%202023.pdf) · 💼 [7](https://honeysales-gmbh.jobs.personio.de/)
@@ -280,13 +280,13 @@ Job counts can go out of date quickly. Check the linked careers page before appl
   👥 11–50 · 💰 Seed, €3.5m (2025) · 💼 ~[openings](https://www.linkedin.com/jobs/search/?keywords=muffintech&location=Berlin%2C%20Germany)
 
 **[Parloa](https://www.parloa.com)**: Enterprise platform for AI voice agents in customer service.<br>
-  👥 ~558 · 💰 Series D, $350m (2026) · 💼 [45](https://jobs.ashbyhq.com/Parloa)
+  👥 ~558 · 💰 Series D, $350m (2026) · 💼 [42](https://jobs.ashbyhq.com/Parloa)
 
 **[Solda AI](https://www.solda.ai)**: Autonomous multilingual voice and text agents that run end-to-end telesales cycles.<br>
   👥 11–50 · 💰 Seed, €4m (2025)
 
 **[Superchat](https://www.superchat.com)**: Unified business-messaging platform with AI agents for customer service and sales.<br>
-  👥 ~100 · 💰 Series A, $15.6m (2022); €18m total · 💼 [19](https://job-boards.greenhouse.io/superchat)
+  👥 ~100 · 💰 Series A, $15.6m (2022); €18m total · 💼 [14](https://job-boards.greenhouse.io/superchat)
 
 **[Synthflow](https://synthflow.ai)**: No-code platform for deploying AI phone agents for business workflows.<br>
   👥 ~68 · 💰 Series A, $20m (2025) · 💼 [6](https://jobs.ashbyhq.com/synthflow)
@@ -298,7 +298,7 @@ Job counts can go out of date quickly. Check the linked careers page before appl
   👥 11–50 · 💰 Seed, $4.5m (2023) · 💼 ~[openings](https://www.linkedin.com/jobs/search/?keywords=Twain%20AI&location=Berlin%2C%20Germany)
 
 **[voize](https://www.voize.ai)**: Speech recognition that turns nurses' spoken notes into structured care documentation.<br>
-  👥 ~151 · 💰 [Series A, $50m (2025)](https://www.voize.ai/de/blog/series-a-funding) · 💼 [46](https://jobs.ashbyhq.com/voize)
+  👥 ~151 · 💰 [Series A, $50m (2025)](https://www.voize.ai/de/blog/series-a-funding) · 💼 [44](https://jobs.ashbyhq.com/voize)
 
 **[Wonderful](https://www.wonderful.ai)**: Multilingual AI agents for enterprise customer operations.<br>
   👥 51–200 · 💰 Seed, $34m (2025) · 💼 ~[openings](https://www.linkedin.com/jobs/search/?keywords=Wonderful%20AI&location=Berlin%2C%20Germany)
@@ -314,7 +314,7 @@ Job counts can go out of date quickly. Check the linked careers page before appl
   👥 11–50 · 💰 Series A, €12m (2025) · 💼 ~[openings](https://www.linkedin.com/jobs/search/?keywords=Baobab%20cyber&location=Berlin%2C%20Germany)
 
 **[bunch](https://www.bunch.capital)**: AI-native fund operations and reporting infrastructure for private-market investors.<br>
-  👥 201–500 · 💰 [Series B, $35m (2026)](https://www.bunch.capital/blog-posts/bunch-sammelt-35-millionen-us-dollar-in-series-b-um-legacy-fund-operations-durch-ki-native-infrastruktur-zu-ersetzen) · 💼 [28](https://jobs.ashbyhq.com/bunch)
+  👥 201–500 · 💰 [Series B, $35m (2026)](https://www.bunch.capital/blog-posts/bunch-sammelt-35-millionen-us-dollar-in-series-b-um-legacy-fund-operations-durch-ki-native-infrastruktur-zu-ersetzen) · 💼 [31](https://jobs.ashbyhq.com/bunch)
 
 **[Cakewalk](https://www.getcakewalk.io)**: AI identity-governance and access-review automation for modern SaaS stacks.<br>
   👥 11–50 · 💰 Seed, $7.5m (2025) · 💼 ~[openings](https://www.linkedin.com/jobs/search/?keywords=Cakewalk%20Berlin&location=Berlin%2C%20Germany)
@@ -365,7 +365,7 @@ Job counts can go out of date quickly. Check the linked careers page before appl
   👥 11–50 · 💰 Series A, €12m (2025) · 💼 [19](https://rulemapping.jobs.personio.com/)
 
 **[Taktile](https://www.taktile.com)**: AI decision platform for underwriting, fraud, and risk operations.<br>
-  👥 ~231 · 💰 [Series C, $110m (2026)](https://taktile.com/articles/taktile-secures-110m-in-goldman-sachs-led-series-c-to-power-ai-transformation-in-financial-institutions) · 💼 [37](https://jobs.ashbyhq.com/taktile)
+  👥 ~231 · 💰 [Series C, $110m (2026)](https://taktile.com/articles/taktile-secures-110m-in-goldman-sachs-led-series-c-to-power-ai-transformation-in-financial-institutions) · 💼 [45](https://jobs.ashbyhq.com/taktile)
 
 **[Taxforce](https://taxforce.ai)**: AI-native tax workflow and compliance platform for professional firms.<br>
   👥 11–50 · 💰 Seed, €5m (2026) · 💼 ~[openings](https://www.linkedin.com/jobs/search/?keywords=Taxforce&location=Berlin%2C%20Germany)
@@ -429,7 +429,7 @@ Job counts can go out of date quickly. Check the linked careers page before appl
   👥 ~80 · 💰 Growth round, €12m (2024) · 💼 [2](https://www.linkedin.com/company/mediaire/jobs/)
 
 **[Nelly](https://www.getnelly.de)**: AI-supported financial and administrative operating system for medical practices.<br>
-  👥 201–500 · 💰 [Series B, €50m (2025)](https://www.getnelly.de/en/blog/nelly-series-b) · 💼 [12](https://jobs.ashbyhq.com/nelly)
+  👥 201–500 · 💰 [Series B, €50m (2025)](https://www.getnelly.de/en/blog/nelly-series-b) · 💼 [1](https://jobs.ashbyhq.com/nelly)
 
 **[Nia Health](https://www.nia-health.de)**: AI-supported digital therapeutics and monitoring for chronic skin conditions.<br>
   👥 ~38 · 💰 Seed, €3.5m · 💼 [1](https://nia.jobs.personio.de/)
@@ -548,7 +548,7 @@ Job counts can go out of date quickly. Check the linked careers page before appl
 ## 🌱 Climate, energy, agriculture and environmental intelligence
 
 **[1KOMMA5°](https://1komma5.com)**: Heartbeat AI virtual power plant and energy-management platform for distributed home-energy assets.<br>
-  👥 3,000+ · 💰 [Pre-IPO round, €150m (2025)](https://1komma5.com/en/press/press-releases/1komma5-extends-pre-ipo-round/) · 💼 [332](https://1komma5grad.jobs.personio.de/)
+  👥 3,000+ · 💰 [Pre-IPO round, €150m (2025)](https://1komma5.com/en/press/press-releases/1komma5-extends-pre-ipo-round/) · 💼 [354](https://1komma5grad.jobs.personio.de/)
 
 **[Beebop](https://beebop.ai)**: AI optimization for flexible electric loads, batteries, and distributed energy assets.<br>
   👥 ~24 · 💰 Seed, $5.5m
@@ -593,7 +593,7 @@ Job counts can go out of date quickly. Check the linked careers page before appl
   👥 ~59 · 💰 Series A, €8.5m (2024) · 💼 [5](https://kugu.jobs.personio.de/)
 
 **[LiveEO](https://live-eo.com)**: Satellite-image AI for monitoring rail, grid, and other infrastructure assets.<br>
-  👥 ~161 · 💰 Series B, €28m (2026) · 💼 [23](https://liveeo-gmbh.jobs.personio.de/)
+  👥 ~161 · 💰 Series B, €28m (2026) · 💼 [22](https://liveeo-gmbh.jobs.personio.de/)
 
 **[MonitorFish](https://monitorfish.com)**: Computer vision and analytics for fish welfare and aquaculture operations.<br>
   👥 11–50 · 💰 Seed, €3.2m · 💼 ~[openings](https://www.linkedin.com/jobs/search/?keywords=MonitorFish&location=Berlin%2C%20Germany)
@@ -605,7 +605,7 @@ Job counts can go out of date quickly. Check the linked careers page before appl
   👥 51–200 · 💰 Series A, $27m (2023) · 💼 ~[openings](https://plana.earth/careers)
 
 **[Reonic](https://reonic.com)**: AI-native operating system for renewable-energy installers, covering sales, design, procurement, and operations.<br>
-  👥 100+ · 💰 [Series A, €13m (2024)](https://reonic.com/en-gb/about/us/) · 💼 [29](https://jobs.ashbyhq.com/reonic)
+  👥 100+ · 💰 [Series A, €13m (2024)](https://reonic.com/en-gb/about/us/) · 💼 [31](https://jobs.ashbyhq.com/reonic)
 
 **[Root Global](https://www.rootglobal.io)**: AI-enabled primary-data and decarbonization platform for food and agricultural supply chains.<br>
   👥 11–50 · 💰 Seed, €8m (2024); >€10m total · 💼 [7](https://jobs.ashbyhq.com/rootglobal)
@@ -623,7 +623,7 @@ Job counts can go out of date quickly. Check the linked careers page before appl
   👥 51–200 · 💰 Growth / strategic funding · 💼 ~[openings](https://www.linkedin.com/jobs/search/?keywords=Solandeo&location=Berlin%2C%20Germany)
 
 **[trawa](https://www.trawa.de)**: AI energy procurement and optimization for commercial and industrial customers.<br>
-  👥 51–200 · 💰 Series A, €24m (2025) · 💼 [13](https://jobs.ashbyhq.com/trawa)
+  👥 51–200 · 💰 Series A, €24m (2025) · 💼 [3](https://jobs.ashbyhq.com/trawa)
 
 **[Tupu](https://tupu.io)**: AI and robotics platform for scalable urban mushroom cultivation.<br>
   👥 11–50 · 💰 Seed, $3.2m (2023) · 💼 ~[openings](https://www.linkedin.com/jobs/search/?keywords=Tupu%20mushrooms&location=Berlin%2C%20Germany)
@@ -782,7 +782,7 @@ Job counts can go out of date quickly. Check the linked careers page before appl
   👥 51–200 · 💰 Series A, $58m (2025) · 💼 ~[openings](https://www.linkedin.com/jobs/search/?keywords=Buena%20property&location=Berlin%2C%20Germany)
 
 **[Cosuno](https://www.cosuno.com)**: AI tendering, pricing, and procurement platform for general contractors and subcontractors.<br>
-  👥 100+ · 💰 [Series B, $30m](https://www.cosuno.com/web/en/blog/series-b-cosuno); [€45m total investment](https://www.cosuno.com/web/en/company) · 💼 [27](https://jobs.ashbyhq.com/cosuno)
+  👥 100+ · 💰 [Series B, $30m](https://www.cosuno.com/web/en/blog/series-b-cosuno); [€45m total investment](https://www.cosuno.com/web/en/company) · 💼 [29](https://jobs.ashbyhq.com/cosuno)
 
 **[Enter](https://enter.de)**: AI-supported energy assessment and renovation planning for residential buildings.<br>
   👥 51–200 · 💰 Series A, €19.4m (2023) · 💼 ~[openings](https://www.linkedin.com/jobs/search/?keywords=Enter%20energy%20Berlin&location=Berlin%2C%20Germany)
@@ -804,10 +804,10 @@ Job counts can go out of date quickly. Check the linked careers page before appl
 ## 🛡️ Defence, resilience and physical security
 
 **[Helsing](https://helsing.ai)**: AI software, sensors, and autonomous systems for European defence.<br>
-  👥 ~841 · 💰 [Series E, $1.8bn (2026)](https://helsing.ai/newsroom/helsing-raises-1-8bn-in-series-e) · 💼 [175](https://helsing.ai/jobs)
+  👥 ~841 · 💰 [Series E, $1.8bn (2026)](https://helsing.ai/newsroom/helsing-raises-1-8bn-in-series-e) · 💼 [173](https://helsing.ai/jobs)
 
 **[Orcrist Technologies](https://orcrist.org)**: AI sensor- and data-fusion intelligence platform for defence, law enforcement, and public safety.<br>
-  👥 11–50 · 💰 Corporate-backed by SRH; amount undisclosed · 💼 [6](https://job-boards.greenhouse.io/orcristtechnologies)
+  👥 11–50 · 💰 Corporate-backed by SRH; amount undisclosed · 💼 [3](https://job-boards.greenhouse.io/orcristtechnologies)
 
 **[Project Q](https://project-q.ai/)**: Open-architecture defence platform that fuses sensor and intelligence data into mission-ready situational awareness.<br>
   👥 ~38 · 💰 [Series A, €15m (2026)](https://www.heliad.com/highlights/european-defense-tech-company-project-q-raises-eur-15m-to-further-develop-its-open-source-platform-hydris) · 💼 [4](https://project-q.jobs.personio.com/)

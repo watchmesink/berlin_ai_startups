@@ -2,7 +2,7 @@
 
 Looking for an AI product role without leaving Berlin? This list brings together local openings and remote jobs available to people living in Germany.
 
-Last checked: **10 December 2026**. There are **98 roles across 51 companies**.
+There are **101 roles across 53 companies**. Last full review: **10 December 2026**. Latest targeted check: **17 December 2026**.
 
 Curated by Gleb Melnikov: [LinkedIn](https://www.linkedin.com/in/melnikovgleb/) · [X/Twitter](https://x.com/hleb_gleb_)
 
@@ -16,7 +16,7 @@ Jobs close between updates, and this list will miss some openings. Before applyi
 
 Each entry shows 👥 team size · 💰 disclosed funding or ownership · 💼 company-wide openings. Company-wide counts come from the most recent board check and may predate the role review. Other counts, team sizes, and funding can reflect earlier disclosures. `~openings` means a reliable count wasn't available.
 
-On 10 December we reviewed the 97 roles listed on 6 December. Six openings were added, including [Alpas](#alpas) in Berlin and [plancraft](#plancraft) for candidates based in Germany. Five previous listings could not be reconfirmed and were removed from the active count. Each watchlist entry has its own check date.
+On 17 December we checked [Europe’s Compute 100](README.md#europe-compute-100) for openings that can be done from Berlin. We added one role at [Axelera AI](#axelera-ai) and two at [Mistral AI](#mistral-ai), and reconfirmed all three [Nebius](#nebius) roles. The other 97 employers are on the [watchlist](#company-watchlist). Each watchlist entry has its own check date.
 
 [Browse open roles](#verified-open-roles) · [Company watchlist](#company-watchlist)
 
@@ -74,6 +74,15 @@ European vehicle marketplace for buyers, private sellers and dealers.<br>
 **PM roles:**
 
 - [Lead Product Manager, AI (m/f/d)](https://job-boards.greenhouse.io/autoscout24/jobs/8218235003) — Berlin or Munich. Weekly office attendance required, up to three days per week. Leads experiments and launches generative AI features for the vehicle marketplace.
+
+## [Axelera AI](https://axelera.ai)
+
+Designs processors and software for running AI models on edge devices and in data centres.<br>
+  👥 [201–500](https://www.linkedin.com/company/axelera-ai/) · 💰 [Funding round, over $250m (2026)](https://axelera.ai/news/axelera-ai-secures-more-than-250-million-funding-on-global-commercial-growth) · 💼 [27](https://jobs.ashbyhq.com/axelera)<br>
+
+**PM roles:**
+
+- [Product Manager/Director - AI Inference Accelerators](https://jobs.ashbyhq.com/axelera/fbf534ab-87da-4ed2-8578-35bc8e9ef0ac) — Full-time, remote from Germany. Owns the Europa accelerator roadmap, pricing and product lifecycle. Fluent business English required. Candidates based in or willing to move to Belgium or Italy get priority.
 
 ## [Babbel](https://www.babbel.com/about-us)
 
@@ -287,6 +296,16 @@ Product-development system for teams and AI agents to plan, build, and track sof
 
 - [Product Manager](https://jobs.ashbyhq.com/Linear/86abcce0-04b2-405c-9a8e-e0ca84813914) — Europe remote; Germany hiring not explicitly confirmed
 
+## [Mistral AI](https://mistral.ai)
+
+Frontier language models, developer tools, AI assistants, and infrastructure for enterprise and sovereign AI deployments.<br>
+  👥 1,000+ · 💰 [Series C, €1.7bn at an €11.7bn post-money valuation (2025)](https://mistral.ai/fr/news/mistral-ai-raises-1-7-b-to-accelerate-technological-progress-with-ai/) · 💼 [296](https://jobs.ashbyhq.com/mistral.ai)<br>
+
+**PM roles:**
+
+- [Product Manager - Network](https://jobs.ashbyhq.com/mistral.ai/e3849558-a056-4077-822c-3fdaeca8a897) — Full-time, remote. Berlin and Munich are listed. Owns networking for Mistral’s AI cloud.
+- [Product Manager - Storage](https://jobs.ashbyhq.com/mistral.ai/e2e589b9-2e66-420a-b091-2582759bf48c) — Full-time, remote. Berlin and Munich are listed. Sets the roadmap for block, file and object storage for AI workloads.
+
 ## [n8n](https://n8n.io)
 
 Connects apps, AI models, and agents so teams can automate workflows.<br>
@@ -303,14 +322,14 @@ Connects apps, AI models, and agents so teams can automate workflows.<br>
 
 ## [Nebius](https://nebius.com)
 
-Full-stack AI cloud providing GPU infrastructure, managed compute, storage, networking, and model-serving services.<br>
-  👥 1,500+ · 💰 [Public company (NASDAQ: NBIS)](https://nebius.com/investor-hub) · 💼 [340](https://job-boards.greenhouse.io/nebius)<br>
+Provides GPU infrastructure, storage, networking and model serving. All three openings require proof of work authorization in the hiring country.<br>
+  👥 1,500+ · 💰 [Public company (NASDAQ: NBIS)](https://nebius.com/investor-hub) · 💼 [328](https://careers.nebius.com/)<br>
 
 **PM roles:**
 
-- [Senior Technical Product Manager – AI Compute Platform](https://careers.nebius.com/job?gh_jid=4897805101) — Europe remote; Germany hiring not explicitly confirmed
-- [Senior Technical Product Manager – Inference Platform](https://careers.nebius.com/job?gh_jid=4921994101) — Berlin or Europe remote
-- [Senior / Principal Technical Product Manager – Storage](https://careers.nebius.com/job?gh_jid=4907634101) — Europe remote; Germany hiring not explicitly confirmed
+- [Senior Technical Product Manager – AI Compute Platform](https://careers.nebius.com/job?gh_jid=4897805101) — Europe remote. Germany hiring not explicitly confirmed.
+- [Senior Technical Product Manager – Inference Platform](https://careers.nebius.com/job?gh_jid=4921994101) — Berlin or Europe remote.
+- [Senior / Principal Technical Product Manager – Storage](https://careers.nebius.com/job?gh_jid=4907634101) — Europe remote. Germany hiring not explicitly confirmed.
 
 ## [Nucs AI](https://www.nucs.ai)
 
@@ -549,34 +568,42 @@ Companies without a verified matching role remain here for future checks. “PM 
 | [Air Apps](https://airapps.co) | [Careers / source](https://jobs.ashbyhq.com/airapps/836c83c7-b20a-486e-885d-a1725f550a3e) | 2026-12-10 | PM roles elsewhere | The AI Product Manager title says Berlin, but the job description requires full-time onsite work in Lisbon. |
 | [AIRTEAM](https://airteam.ai) | [Careers / source](https://airteam.ai) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Aivy](https://www.aivy.app) | [Careers / source](https://www.aivy.app/jobs) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
-| [Akhetonics](https://akhetonics.com) | [Careers / source](https://www.akhetonics.com/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
+| [Akhetonics](https://akhetonics.com) | [Careers / source](https://akhetonics-gmbh.jobs.personio.de/) | 2026-12-17 | No matching PM roles | The two listings are an open application and a Munich office manager vacancy. |
+| [AKI.IO](https://aki.io) | [Careers / source](https://aki.io/) | 2026-12-17 | Unable to verify | Berlin-based inference provider. A complete hiring list and Seed or equivalent maturity could not be confirmed. |
 | [akirolabs](https://akirolabs.com) | [Careers / source](https://www.akirolabs.com/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [alcemy](https://alcemy.tech) | [Careers / source](https://alcemy.tech) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
-| [Aleph Alpha](https://aleph-alpha.com) | [Careers / source](https://jobs.ashbyhq.com/AlephAlpha) | 2026-12-06 | No matching PM roles | The current employer board lists no matching product-management role. |
+| [Aleph Alpha](https://aleph-alpha.com) | [Careers / source](https://jobs.ashbyhq.com/AlephAlpha) | 2026-12-17 | No matching PM roles | The employer lists five vacancies, including four with Berlin as an option. None is a PM position. |
 | [All3](https://www.all3.com) | [Careers / source](https://www.all3.com) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Almetra](https://almetra.ai) | [Careers / source](https://www.almetra.ai/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [ALOCAI](https://alocai.com) | [Careers / source](https://altagramgroup.jobs.personio.de/) | 2026-11-20 | No matching PM roles | Official job feed checked; no matching product-management role. Germany eligibility must be checked for future openings. |
+| [AMI Labs](https://amilabs.xyz) | [Careers / source](https://jobs.ashbyhq.com/ami) | 2026-12-17 | No matching PM roles | The AMI hiring board lists ten openings, none in product management. |
 | [Amplemarket](https://www.amplemarket.com) | [Careers / source](https://job-boards.eu.greenhouse.io/amplemarket) | 2026-12-06 | No matching PM roles | The current board lists 15 openings. The former EMEA Senior Product Manager posting is absent. |
 | [anabrid](https://anabrid.com) | [Careers / source](https://anabrid.com) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Andercore](https://www.andercore.com) | [Careers / source](https://jobs.ashbyhq.com/andercore) | 2026-12-06 | No matching PM roles | The current employer board lists no matching product-management role. |
 | [Anthropic](https://www.anthropic.com/careers/jobs) | [Careers / source](https://job-boards.greenhouse.io/anthropic) | 2026-11-20 | PM roles elsewhere | Active PM openings list US locations. Public-sector remote flexibility is listed with Washington, DC. |
 | [Anysphere / Cursor](https://cursor.com/careers) | [Careers / source](https://jobs.ashbyhq.com/cursor) | 2026-11-20 | No matching PM roles | Official job feed checked; no matching product-management role. Germany eligibility must be checked for future openings. |
 | [Apheris](https://www.apheris.com) | [Careers / source](https://apheris.jobs.personio.de/) | 2026-11-20 | No matching PM roles | Official job feed checked; no matching product-management role. Germany eligibility must be checked for future openings. |
+| [Arago](https://www.arago.inc) | [Careers / source](https://jobs.ashbyhq.com/arago) | 2026-12-17 | No matching PM roles | None of the 16 advertised positions covers product management. |
 | [Arbio](https://arbio.com) | [Careers / source](https://careers.arbio.com/) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [ARC Intelligence](https://www.arc-intelligence.de) | [Careers / source](https://www.arc-intelligence.de) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
+| [Arlequin AI](https://arlq.ai) | [Careers / source](https://arlq.ai/careers) | 2026-12-17 | PM roles elsewhere | Senior Product Manager is onsite in Paris. The Germany-remote position is in sales. |
 | [Ascléa](https://asclea.ai) | [Careers / source](https://asclea.ai/jobs) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [AssistMe](https://assistme.io) | [Careers / source](https://assistme.jobs.personio.com/) | 2026-11-20 | No matching PM roles | Official job feed checked; no matching product-management role. Germany eligibility must be checked for future openings. |
+| [AtlasEdge](https://atlasedge.com) | [Careers / source](https://atlasedge.com/careers/) | 2026-12-17 | No matching PM roles | The German listings cover data centre operations, support and software engineering. |
 | [Attio](https://attio.com) | [Careers / source](https://jobs.ashbyhq.com/attio) | 2026-12-06 | No matching PM roles | The current employer board lists no matching product-management role. |
 | [AVAYL](https://www.avayl.tech) | [Careers / source](https://www.avayl.tech/jobs) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [AWS](https://www.amazon.jobs/en/search?base_query=product+manager+AI&loc_query=Germany) | [Careers / source](https://www.amazon.jobs/en/search?base_query=product+manager+AI&loc_query=Germany) | 2026-11-11 | Unable to verify | Careers search checked; no matching AWS AI PM posting verified for Berlin or Germany remote. |
 | [Awtomated](https://awtomated.com) | [Careers / source](https://awtomated.com) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Baobab](https://baobab.io) | [Careers / source](https://baobabinsurancegmbh.recruitee.com/) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
+| [Basecamp Research](https://www.basecamp-research.com) | [Careers / source](https://jobs.ashbyhq.com/basecamp-research) | 2026-12-17 | No matching PM roles | The current ten openings do not include the previously advertised Market Product Lead role. |
 | [Basking Automation](https://www.basking.io) | [Careers / source](https://www.basking.io/jobs) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Bayes Esports](https://www.bayesesports.com) | [Careers / source](https://www.bayesesports.com) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Beam AI](https://beam.ai) | [Careers / source](https://beam.ai/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [BeatSquares](https://beatsquares.com) | [Careers / source](https://www.beatsquares.com/jobs) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Beebop](https://beebop.ai) | [Careers / source](https://beebop.ai) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
-| [Black Forest Labs](https://bfl.ai/careers) | [Careers / source](https://bfl.ai/careers) | 2026-11-11 | PM roles elsewhere | Product Research Lead lists Freiburg; Berlin or Germany-wide remote not confirmed. |
+| [Bioptimus](https://www.bioptimus.com) | [Careers / source](https://www.bioptimus.com/careers) | 2026-12-17 | No matching PM roles | The company accepts general applications in Paris and remotely in the EU. No specific PM vacancy is listed. |
+| [Black Forest Labs](https://bfl.ai) | [Careers / source](https://jobs.ashbyhq.com/black-forest-labs) | 2026-12-17 | No matching PM roles | The Berlin options are in sales and legal. The current board lists no PM opening. |
+| [Black Semiconductor](https://blacksemiconductor.de) | [Careers / source](https://black-semiconductor.jobs.personio.de/) | 2026-12-17 | No matching PM roles | The company’s Personio board reports no open positions. |
 | [Bliq](https://bliq.ai) | [Careers / source](https://www.bliq.ai/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Bonsai Labs](https://bonsai-labs.com) | [Careers / source](https://bonsai-labs.com/careers/ai-product-manager) | 2026-12-06 | Unable to verify | The Europe-remote AI Product Manager ad covers delivery across three to five client projects. Ownership of a product roadmap could not be established. |
 | [Born](https://www.born.com) | [Careers / source](https://www.born.com) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
@@ -587,6 +614,7 @@ Companies without a verified matching role remain here for future checks. “PM 
 | [BuildingMinds](https://buildingminds.com) | [Careers / source](https://buildingminds.com/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Caeli Wind](https://caeli-wind.de) | [Careers / source](https://caeli-wind.de) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Cakewalk](https://www.getcakewalk.io) | [Careers / source](https://www.getcakewalk.io) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
+| [Callosum](https://www.callosum.com) | [Careers / source](https://www.callosum.com/join-us) | 2026-12-17 | No matching PM roles | The 13 listings cover technical roles and expressions of interest. None is a PM vacancy. |
 | [Cambrium](https://www.cambrium.bio) | [Careers / source](https://cambrium.jobs.personio.com/) | 2026-11-11 | No matching PM roles | Official job feed checked; no matching product-management role. Germany eligibility must be checked for future openings. |
 | [Camunda](https://camunda.com/) | [Careers / source](https://jobs.ashbyhq.com/camunda) | 2026-12-10 | Unable to verify | The Distributed Agentic Platform PM posting was last verified on 6 December. A current application could not be confirmed. |
 | [CANDIS](https://www.candis.io) | [Careers / source](https://jobs.candis.io/jobs) | 2026-12-06 | No matching PM roles | The Berlin board lists two openings, in accounting consulting and search marketing. |
@@ -598,15 +626,22 @@ Companies without a verified matching role remain here for future checks. “PM 
 | [Checkly](https://www.checklyhq.com) | [Careers / source](https://www.checklyhq.com/careers/) | 2026-12-10 | Unable to verify | The DevTools & AI Reliability PM role was absent from the 6 December board. The earlier posting could not be reconfirmed. |
 | [Choco](https://choco.com) | [Careers / source](https://choco.careers.hibob.com/jobs) | 2026-12-10 | Unable to verify | Senior Product Manager (E-Commerce) was listed for Berlin on 6 December. The current HiBob board could not be verified. |
 | [Circle Health](https://www.circle.health) | [Careers / source](https://www.circle.health/de/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
+| [Civo](https://www.civo.com) | [Careers / source](https://careers.civo.com/jobs) | 2026-12-17 | No matching PM roles | The GPU infrastructure project manager opening covers delivery, with no product ownership role listed. |
+| [Clastix](https://clastix.io) | [Careers / source](https://clastix.io/careers/) | 2026-12-17 | No matching PM roles | The Europe-remote positions cover sales, pre-sales and technical marketing. |
 | [Climatiq](https://www.climatiq.io) | [Careers / source](https://jobs.ashbyhq.com/climatiq) | 2026-11-11 | No matching PM roles | Official job feed checked; no matching product-management role. Germany eligibility must be checked for future openings. |
 | [CoachHub](https://www.coachhub.com) | [Careers / source](https://www.coachhub.com) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Cognee](https://www.cognee.ai) | [Careers / source](https://www.cognee.ai/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Cogram](https://www.cogram.com) | [Careers / source](https://cogram.com/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Cohere](https://cohere.com/careers) | [Careers / source](https://jobs.ashbyhq.com/cohere) | 2026-12-06 | PM roles elsewhere | The PM roles list Toronto, London, Montreal, New York, or US/Canada locations. |
 | [ComplyDo](https://www.complydo.io) | [Careers / source](https://www.complydo.io) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
+| [Compute Desk](https://www.computedesk.com) | [Careers / source](https://www.computedesk.com/careers) | 2026-12-17 | No matching PM roles | The three London vacancies cover quantitative modelling and engineering. |
+| [Cortecs](https://cortecs.ai) | [Careers / source](https://cortecs.ai/about-us) | 2026-12-17 | Unable to verify | The Vienna team’s website does not list all openings or confirm eligibility to work from Germany. |
+| [CUDO Compute](https://www.cudocompute.com) | [Careers / source](https://www.cudocompute.com/careers) | 2026-12-17 | No matching PM roles | The remote openings cover HPC engineering and people operations. |
+| [CuspAI](https://cusp.ai) | [Careers / source](https://jobs.ashbyhq.com/cuspai) | 2026-12-17 | No matching PM roles | The Berlin-eligible Materials Knowledge Architect role sits in Product Management but focuses on data models and ingestion. |
+| [Daisytuner](https://daisytuner.com) | [Careers / source](https://daisytuner.com/careers/technical-product-lead) | 2026-12-17 | PM roles elsewhere | The (Senior) Technical Product Lead role is hybrid in Darmstadt and requires fluent German and English. |
 | [Dataiku](https://www.dataiku.com) | [Careers / source](https://job-boards.greenhouse.io/dataiku) | 2026-11-20 | No matching PM roles | Official job feed checked; no matching product-management role. Germany eligibility must be checked for future openings. |
 | [Datarade](https://datarade.ai) | [Careers / source](https://datarade.ai) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
-| [DeepL](https://www.deepl.com) | [Careers / source](https://jobs.ashbyhq.com/deepl) | 2026-12-06 | No matching PM roles | The current employer board lists no matching product-management role. |
+| [DeepL](https://www.deepl.com) | [Careers / source](https://jobs.ashbyhq.com/DeepL) | 2026-12-17 | No matching PM roles | The six current openings include hybrid roles in Munich, with no PM vacancy. |
 | [deepset](https://www.deepset.ai) | [Careers / source](https://jobs.ashbyhq.com/deepsetai) | 2026-12-06 | No matching PM roles | The current employer board lists no matching product-management role. |
 | [DeepSpin](https://www.deepspin.io) | [Careers / source](https://deepspin-gmbh.jobs.personio.com/) | 2026-11-20 | No matching PM roles | Official job feed checked; no matching product-management role. Germany eligibility must be checked for future openings. |
 | [Deltia](https://www.deltia.ai) | [Careers / source](https://www.almetra.ai/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
@@ -615,31 +650,44 @@ Companies without a verified matching role remain here for future checks. “PM 
 | [Diligent AI](https://www.godiligent.ai) | [Careers / source](https://godiligentai.notion.site/careers-at-diligent) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [dive solutions](https://www.dive-solutions.de) | [Careers / source](https://www.dive-solutions.de) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [dltHub](https://dlthub.com) | [Careers / source](https://dlthub.com) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
+| [Domyn](https://www.domyn.com) | [Careers / source](https://www.domyn.com/careers/roles) | 2026-12-17 | No matching PM roles | The current list covers Milan hiring in engineering, finance and operations. |
 | [Dot](https://www.getdot.ai) | [Careers / source](https://www.getdot.ai) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
+| [Doubleword](https://www.doubleword.ai) | [Careers / source](https://www.doubleword.ai/careers/) | 2026-12-17 | No matching PM roles | Both vacancies are technical staff roles in inference engineering. |
 | [Dryad Networks](https://www.dryad.net) | [Careers / source](https://www.dryad.net/jobs) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Dunia](https://dunia.ai) | [Careers / source](https://dunia.jobs.personio.com/) | 2026-11-20 | No matching PM roles | Official job feed checked; no matching product-management role. Germany eligibility must be checked for future openings. |
 | [Dust](https://dust.tt/careers) | [Careers / source](https://jobs.ashbyhq.com/dust) | 2026-12-06 | No matching PM roles | The current employer board lists no matching product-management role. |
 | [Duvo](https://www.duvo.ai) | [Careers / source](https://jobs.ashbyhq.com/duvo) | 2026-12-06 | No matching PM roles | The Founding Product Manager posting is absent from the current 13-role board. |
+| [Echelon](https://echelon-dc.com) | [Careers / source](https://echelon-dc.com/current-vacancies/) | 2026-12-17 | Unable to verify | The vacancies section did not show a list or confirm that hiring had closed. |
+| [Eclairion](https://eclairion.com) | [Careers / source](https://eclairion.com/emplois) | 2026-12-17 | No matching PM roles | The French listings cover data centre construction and operations, including project management. |
 | [Elastic](https://www.elastic.co/careers/jobs) | [Careers / source](https://job-boards.greenhouse.io/elastic) | 2026-11-11 | PM roles elsewhere | PM locations: Spain, Greece, United Kingdom, United States. Berlin/Germany remote not verified. |
 | [Elephant](https://www.elephantcompany.com) | [Careers / source](https://www.elephantcompany.com/de/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [ElevenLabs](https://elevenlabs.io/careers) | [Careers / source](https://elevenlabs.io/careers/positions) | 2026-11-11 | No matching PM roles | Current 130-role feed has no product-management opening; post-production is excluded. Germany appears on other roles. |
+| [Embedl](https://embedl.ai) | [Careers / source](https://career.embedl.ai/jobs) | 2026-12-17 | No matching PM roles | The company reports no current vacancies. |
 | [Empion](https://empion.io) | [Careers / source](https://empion.io) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Endel](https://endel.io) | [Careers / source](https://endel.io) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Enote](https://enote.com) | [Careers / source](https://enote.com) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
+| [Enta Compute](https://entacompute.com) | [Careers / source](https://entacompute.com) | 2026-12-17 | Unable to verify | The compute auction site does not publish a vacancy list or hiring locations. |
 | [Enter](https://enter.de) | [Careers / source](https://enter.de) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
+| [Euclyd](https://www.euclyd.ai) | [Careers / source](https://careers.euclyd.ai/) | 2026-12-17 | No matching PM roles | The sole listing invites general applications. |
 | [Even Realities](https://www.evenrealities.com) | [Careers / source](https://www.evenrealities.com) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
+| [evroc](https://evroc.com) | [Careers / source](https://evrocab-1692891239.teamtailor.com/jobs) | 2026-12-17 | No matching PM roles | The board lists Stockholm engineering roles and general applications. |
 | [Exazyme](https://exazyme.com) | [Careers / source](https://exazyme.com/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Explosion](https://explosion.ai) | [Careers / source](https://explosion.ai) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [FactoryPal](https://factorypal.com) | [Careers / source](https://factorypal.com/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [FICUS Health](https://ficus-health.de) | [Careers / source](https://ficus-health.de) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Flank](https://flank.ai) | [Careers / source](https://flank.ai/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
+| [FlexAI](https://flex.ai) | [Careers / source](https://ats.rippling.com/flexai/jobs) | 2026-12-17 | No matching PM roles | The listed engineering, operations and sales roles are in India or the US. |
 | [Footprint Technologies](https://footprinttech.de) | [Careers / source](https://footprinttech.de/jobs) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [forward earth](https://www.forward-earth.com) | [Careers / source](https://forwardearth.recruitee.com) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
+| [Fractile](https://fractile.com) | [Careers / source](https://fractile.com/jobs) | 2026-12-17 | No matching PM roles | The 20 open roles include chip design and validation, with no PM opening. |
 | [Frequenz](https://www.frequenz.com) | [Careers / source](https://www.frequenz.com/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Freshflow](https://www.freshflow.ai) | [Careers / source](https://freshflow.ai:443/careers/) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
+| [Frontier Computing](https://frontier.site) | [Careers / source](https://frontier.site/careers) | 2026-12-17 | No matching PM roles | The two Cambridge openings are technical staff roles in biology and engineering. |
 | [FrontNow](https://frontnow.com) | [Careers / source](https://frontnow.com/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Fuchs & Eule](https://www.fuchs-eule.de) | [Careers / source](https://www.fuchs-eule.de/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [GALVANY](https://galvany.de) | [Careers / source](https://jobs.ashbyhq.com/galvany) | 2026-12-06 | No matching PM roles | The current employer board lists no matching product-management role. |
+| [Genesis Cloud](https://www.linkedin.com/company/genesiscloud/) | [Careers / source](https://www.linkedin.com/company/genesiscloud/) | 2026-12-17 | Unable to verify | The company website was inaccessible. A complete vacancy list and Berlin eligibility could not be verified. |
+| [Gensyn](https://www.gensyn.ai) | [Careers / source](https://job-boards.greenhouse.io/gensyn) | 2026-12-17 | No matching PM roles | The remote listings are a research internship and an open application. |
 | [German Bionic](https://www.germanbionic.com) | [Careers / source](https://www.germanbionic.com) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [GitButler](https://gitbutler.com) | [Careers / source](https://gitbutler.com/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [GlassFlow](https://www.glassflow.dev) | [Careers / source](https://www.glassflow.dev/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
@@ -648,51 +696,66 @@ Companies without a verified matching role remain here for future checks. “PM 
 | [Green Fusion](https://www.green-fusion.de) | [Careers / source](https://green-fusion.jobs.personio.com/) | 2026-11-20 | No matching PM roles | Official job feed checked; no matching product-management role. Germany eligibility must be checked for future openings. |
 | [GreenPow](https://greenpow.io) | [Careers / source](https://greenpow.io) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [GRID](https://grid.gg) | [Careers / source](https://grid.recruitee.com/) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
+| [H Company](https://hcompany.ai) | [Careers / source](https://jobs.ashbyhq.com/hcompany) | 2026-12-17 | No matching PM roles | The current board lists 28 openings, with no PM vacancy. |
 | [handly](https://www.handly.de/) | [Careers / source](https://www.handly.de/) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Harvey](https://www.harvey.ai/careers) | [Careers / source](https://jobs.ashbyhq.com/harvey) | 2026-11-11 | Unable to verify | PM roles primarily US-based; Finance Applications Product Owner says Remote without an eligible country. |
 | [Helsing](https://helsing.ai) | [Careers / source](https://helsing.ai/jobs) | 2026-12-06 | PM roles elsewhere | The Electronic Warfare posting is absent. The Autonomy and Autonomous Systems Command & Control descriptions require Munich residence or relocation, even though their location tags include Berlin. |
 | [HexaFarms](https://hexafarms.com) | [Careers / source](https://hexafarms.com) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [HeyJobs](https://www.heyjobs.co) | [Careers / source](https://www.heyjobs.co) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [HeyLama](https://www.heylama.com) | [Careers / source](https://www.heylama.com) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
+| [Hivenet](https://www.hivenet.com) | [Careers / source](https://www.hivenet.com/careers) | 2026-12-17 | No matching PM roles | The employer explicitly reports no open roles. |
 | [Holocene](https://holocene.eu) | [Careers / source](https://holocene-gmbh.jobs.personio.com/) | 2026-11-20 | No matching PM roles | Official job feed checked; no matching product-management role. Germany eligibility must be checked for future openings. |
 | [Hortiya](https://hortiya.com) | [Careers / source](https://hortiya.com) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Hugging Face](https://apply.workable.com/huggingface/) | [Careers / source](https://apply.workable.com/huggingface/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Hypatos](https://www.hypatos.ai) | [Careers / source](https://hypatos-gmbh.jobs.personio.com/) | 2026-11-20 | No matching PM roles | Official job feed checked; no matching product-management role. Germany eligibility must be checked for future openings. |
+| [Hyperstack](https://www.hyperstack.cloud) | [Careers / source](https://job-boards.eu.greenhouse.io/nexgencloud) | 2026-12-17 | No matching PM roles | NexGen Cloud recruits for Hyperstack. Its current board lists no PM opening. |
 | [ICEYE](https://www.iceye.com) | [Careers / source](https://www.iceye.com/careers?hsLang=en) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Inceptive](https://inceptive.com) | [Careers / source](https://job-boards.greenhouse.io/inceptive) | 2026-11-20 | No matching PM roles | Official job feed checked; no matching product-management role. Germany eligibility must be checked for future openings. |
+| [Ineffable Intelligence](https://www.ineffable.ai) | [Careers / source](https://jobs.ashbyhq.com/ineffable) | 2026-12-17 | No matching PM roles | None of the four advertised positions covers product management. |
+| [Inherent](https://inherentlabs.ai) | [Careers / source](https://jobs.ashbyhq.com/inherent) | 2026-12-17 | No matching PM roles | The company’s hiring board lists no open positions. |
 | [Inhubber](https://inhubber.com) | [Careers / source](https://inhubber.com/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Inkitt](https://www.inkitt.com) | [Careers / source](https://www.inkitt.com) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Intenseye](https://www.intenseye.com) | [Careers / source](https://www.intenseye.com/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
+| [iPronics](https://ipronics.com) | [Careers / source](https://ipronics.com/careers/) | 2026-12-17 | PM roles elsewhere | Director of Product Management lists Santa Clara, California. |
 | [JetBrains](https://www.jetbrains.com) | [Careers / source](https://www.jetbrains.com/careers/jobs/) | 2026-12-06 | Unable to verify | The NoPressure Product Lead link redirects to the hiring board. A replacement Berlin application could not be verified. |
 | [Jomigo](https://www.jomigo.de) | [Careers / source](https://www.jomigo.de/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
+| [Jua](https://jua.ai) | [Careers / source](https://jua.ai/careers/) | 2026-12-17 | No matching PM roles | The careers page reports no open positions. |
 | [Juna AI](https://juna.ai) | [Careers / source](https://juna-ai.jobs.personio.de/) | 2026-11-20 | No matching PM roles | Official job feed checked; no matching product-management role. Germany eligibility must be checked for future openings. |
 | [JustWatch](https://www.justwatch.com) | [Careers / source](https://jobs.lever.co/justwatch) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Kittl](https://www.kittl.com) | [Careers / source](https://www.kittl.com/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Knowunity](https://knowunity.com) | [Careers / source](https://jobs.ashbyhq.com/knowunity) | 2026-12-06 | No matching PM roles | The current employer board lists no matching product-management role. |
+| [Kog](https://www.kog.ai) | [Careers / source](https://jobs.ashbyhq.com/kog) | 2026-12-17 | No matching PM roles | The sole vacancy is a software engineering job in Paris. |
 | [Konvo AI](https://www.konvo.ai) | [Careers / source](https://www.konvo.ai/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [KREATIZE](https://www.kreatize.com) | [Careers / source](https://www.kreatize.com) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [KUGU](https://kugu.de) | [Careers / source](https://kugu.jobs.personio.de/) | 2026-11-20 | No matching PM roles | Official job feed checked; no matching product-management role. Germany eligibility must be checked for future openings. |
 | [kyp.ai](https://www.kyp.ai) | [Careers / source](https://www.kyp.ai) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
+| [Kyutai](https://kyutai.org) | [Careers / source](https://kyutai.homerun.co/) | 2026-12-17 | No matching PM roles | The only opening is Technical Staff in Paris. |
 | [LangChain](https://www.langchain.com/careers) | [Careers / source](https://jobs.ashbyhq.com/langchain) | 2026-12-06 | PM roles elsewhere | The LangSmith and Monetization PM roles list New York and San Francisco. |
 | [Langdock](https://langdock.com) | [Careers / source](https://langdock.com/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Langfuse](https://langfuse.com/careers) | [Careers / source](https://langfuse.com/careers) | 2026-11-20 | Tracked under ClickHouse | See the live Langfuse Product Manager posting under ClickHouse. |
+| [Latent Labs](https://www.latentlabs.com) | [Careers / source](https://www.latentlabs.com/) | 2026-12-17 | No matching PM roles | The London and San Francisco vacancies cover engineering and research. |
 | [LawX](https://lawx.ai) | [Careers / source](https://lawx.ai) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
+| [Leafcloud](https://www.leaf.cloud) | [Careers / source](https://join.com/companies/leafcloud) | 2026-12-17 | No matching PM roles | The current board shows no openings. The older Product Owner blog post is absent from the board. |
 | [Leaping AI](https://leapingai.com) | [Careers / source](https://leapingai.com) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Levity](https://levity.ai) | [Careers / source](https://levity.ai/jobs) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
+| [LightOn](https://www.lighton.ai) | [Careers / source](https://www.lighton.ai/about) | 2026-12-17 | Unable to verify | The available company and hiring pages did not establish a complete vacancy list or Berlin eligibility. |
 | [Lindera](https://www.lindera.de) | [Careers / source](https://lindera.zohorecruit.eu/jobs/Stellenangebote) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [LipoCheck](https://lipocheck.de) | [Careers / source](https://lipocheck.de) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
+| [Literal Labs](https://www.literal-labs.ai) | [Careers / source](https://www.literal-labs.ai/careers/) | 2026-12-17 | No matching PM roles | The 2027 hiring page lists research and engineering roles. |
 | [LiveEO](https://live-eo.com) | [Careers / source](https://liveeo-gmbh.jobs.personio.de/) | 2026-12-06 | No matching PM roles | The ISR Product Manager posting is absent from the current Personio board. The Senior Project Manager vacancy is a different role. |
 | [Loudly](https://www.loudly.com) | [Careers / source](https://www.loudly.com) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Lovable](https://lovable.dev/careers) | [Careers / source](https://job-boards.greenhouse.io/lovable) | 2026-11-11 | PM roles elsewhere | PM locations: Stockholm. Berlin/Germany remote not verified. |
+| [Lumai](https://lumai.ai) | [Careers / source](https://jobs.ashbyhq.com/lumai) | 2026-12-17 | No matching PM roles | The Oxford project manager role covers project delivery. No product management vacancy was listed. |
+| [Lyceum](https://lyceum.technology) | [Careers / source](https://lyceum.technology/company/careers/) | 2026-12-17 | No matching PM roles | The Berlin and Zurich listings cover engineering, sales and operations. The company reports [pre-seed funding](https://lyceum.technology/blog/lyceum-raises-10-3-million-in-pre-seed-funding/). |
 | [MakerVerse](https://www.makerverse.com) | [Careers / source](https://www.makerverse.com) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Matrix42](https://www.matrix42.com) | [Careers / source](https://matrix42.jobs.personio.com/) | 2026-11-20 | No matching PM roles | The Intelligent Service Management listing is absent from the current careers feed. |
 | [mediaire](https://mediaire.ai) | [Careers / source](https://mediaire.ai) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
+| [Melious](https://melious.ai) | [Careers / source](https://melious.ai/about) | 2026-12-17 | Unable to verify | The company identifies its Saarbrücken team, but the full vacancy list and Berlin eligibility remain unclear. |
 | [Mercanis](https://www.mercanis.com) | [Careers / source](https://mercanis.jobs.personio.de/) | 2026-11-20 | No matching PM roles | Official job feed checked; no matching product-management role. Germany eligibility must be checked for future openings. |
 | [Meta](https://www.metacareers.com/jobs/) | [Careers / source](https://www.metacareers.com/jobsearch/) | 2026-11-11 | Unable to verify | Dynamic careers search did not expose a verifiable matching posting; Germany eligibility unresolved. |
 | [Micropsi Industries](https://www.micropsi-industries.com) | [Careers / source](https://www.micropsi-industries.com) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Microsoft](https://careers.microsoft.com/) | [Careers / source](https://careers.microsoft.com/) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Mirelo](https://mirelo.ai) | [Careers / source](https://jobs.ashbyhq.com/mirelo) | 2026-12-06 | No matching PM roles | The current employer board lists no matching product-management role. |
-| [Mistral AI](https://mistral.ai) | [Careers / source](https://jobs.ashbyhq.com/mistral.ai) | 2026-11-20 | PM roles elsewhere | Open PM roles list Paris, London, or New York. |
 | [mixedbread](https://www.mixedbread.com) | [Careers / source](https://www.mixedbread.com/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [MoBerries](https://www.moberries.com) | [Careers / source](https://www.moberries.com) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [MongoDB](https://www.mongodb.com/careers) | [Careers / source](https://www.mongodb.com/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
@@ -700,24 +763,37 @@ Companies without a verified matching role remain here for future checks. “PM 
 | [Morpheus Space](https://www.morpheus-space.com) | [Careers / source](https://careers.morpheus.space/) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [MOTIONTAG](https://www.motiontag.com) | [Careers / source](https://motiontag.jobs.personio.de/) | 2026-11-11 | No matching PM roles | Official job feed checked; no matching product-management role. Germany eligibility must be checked for future openings. |
 | [MOTOR AI](https://motor-ai.com) | [Careers / source](https://motor-ai.com/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
+| [MountAIn](https://www.mountainedge.ai) | [Careers / source](https://www.mountainedge.ai/) | 2026-12-17 | Unable to verify | “Product Lead” describes a user of the platform. No vacancy list or location terms could be confirmed. |
 | [muffintech](https://muffintech.ai) | [Careers / source](https://muffintech.ai) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
+| [Multiverse Computing](https://multiversecomputing.com) | [Careers / source](https://multiversecomputing.teamtailor.com/jobs) | 2026-12-17 | No matching PM roles | The board lists engineering management for the product team, with no PM vacancy. |
 | [N26](https://n26.com/) | [Careers / source](https://job-boards.greenhouse.io/n26) | 2026-12-06 | No matching PM roles | The ML Platform posting is absent. The Berlin Investments PM description covers retail investing without an explicit AI/ML remit. |
+| [Nebul](https://nebul.com) | [Careers / source](https://nebul-bv.jobs.personio.com/) | 2026-12-17 | PM roles elsewhere | Both Product Owner descriptions require living in the Netherlands within commuting distance of The Hague, despite their remote labels. |
 | [Nelly](https://www.getnelly.de) | [Careers / source](https://www.getnelly.de/en/jobs) | 2026-12-06 | No matching PM roles | The Berlin careers page lists one Customer Success opening. Neither previously listed product role appears on the current board. |
 | [NENNA.AI](https://www.nenna.ai) | [Careers / source](https://www.nenna.ai) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [NexDash](https://www.nexdash.com) | [Careers / source](https://www.nexdash.com) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Nia Health](https://www.nia-health.de) | [Careers / source](https://nia.jobs.personio.de/) | 2026-11-20 | No matching PM roles | Official job feed checked; no matching product-management role. Germany eligibility must be checked for future openings. |
+| [nLighten](https://www.nlighten.com) | [Careers / source](https://job-boards.eu.greenhouse.io/nlighten/jobs/5049788101) | 2026-12-17 | Unable to verify | Director Solutions & Product covers AI infrastructure. The listing says Europe without confirming remote work or a Berlin base. |
 | [Noah Labs](https://www.noah-labs.com) | [Careers / source](https://www.noah-labs.com) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Nodes & Links](https://nodeslinks.com/) | [Careers / source](https://app.screenloop.com/careers/nodesandlinks/) | 2026-11-11 | Unable to verify | Previous role page exposes a title but not enough current job/eligibility details. |
+| [Northflank](https://northflank.com) | [Careers / source](https://northflank.com/careers) | 2026-12-17 | No matching PM roles | The company reports no open positions. |
+| [Nosana](https://www.nosana.com) | [Careers / source](https://www.nosana.com/about/) | 2026-12-17 | Unable to verify | The site lists GPU workloads as jobs. A full employment board and German hiring terms could not be verified. |
 | [Nostos Genomics](https://www.nostos-genomics.com) | [Careers / source](https://nostosgenomics.recruitee.com/) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Nota AI](https://www.nota.ai) | [Careers / source](https://career.nota.ai/en/jobs) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Noxtua](https://www.noxtua.com) | [Careers / source](https://www.noxtua.com/company/jobs) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
+| [Nscale](https://www.nscale.com) | [Careers / source](https://job-boards.greenhouse.io/nscaleoperationsukltd) | 2026-12-17 | PM roles elsewhere | Senior Product Manager, Platform lists the UK. The deployment automation PM role limits remote work to the US. |
 | [Nuuron](https://www.nuuron.com) | [Careers / source](https://www.nuuron.com) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [NVIDIA](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite) | [Careers / source](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [nyris](https://www.nyris.io) | [Careers / source](https://www.nyris.io/company/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [ObjectBox](https://objectbox.io) | [Careers / source](https://objectbox.io/jobs/) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
+| [OLIX](https://olix.com) | [Careers / source](https://olix.com/careers) | 2026-12-17 | No matching PM roles | The board lists engineering, operations and program roles, with no PM opening. |
 | [omni:us](https://omnius.com) | [Careers / source](https://omnius.com) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [OpenAI](https://openai.com/careers/search/) | [Careers / source](https://jobs.ashbyhq.com/openai) | 2026-11-20 | PM roles elsewhere | Open PM roles list San Francisco or New York. |
+| [Openchip](https://openchip.com) | [Careers / source](https://openchip.com/work-with-us/) | 2026-12-17 | No matching PM roles | The company lists 26 positions, none in product management. |
 | [OpenHealth Technologies](https://www.open-health.app) | [Careers / source](https://www.open-health.app) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
+| [Optalysys](https://optalysys.com) | [Careers / source](https://optalysys.com/careers/) | 2026-12-17 | PM roles elsewhere | VP Product is a permanent US position. |
+| [Optio](https://www.optioinvest.com) | [Careers / source](https://www.optioinvest.com/job-openings) | 2026-12-17 | No matching PM roles | Sweden’s Optio Investment Partners lists no open positions. |
+| [Ora Computing](https://www.oracomputing.com) | [Careers / source](https://www.oracomputing.com/careers) | 2026-12-17 | No matching PM roles | The company accepts introductions but reports no open positions. |
+| [Ori](https://radiant.co/ori) | [Careers / source](https://jobs.ashbyhq.com/radiant) | 2026-12-17 | PM roles elsewhere | Ori merged with Radiant. All seven remote Senior/Principal Product Manager roles are UK-only. |
 | [Oviva](https://oviva.com) | [Careers / source](https://jobs.ashbyhq.com/oviva) | 2026-12-06 | No matching PM roles | The current employer board lists no matching product-management role. |
 | [Ovom](https://ovomcare.com) | [Careers / source](https://ovomcare.com) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [PAIR Finance](https://www.pairfinance.com) | [Careers / source](https://pair.jobs.personio.com/) | 2026-11-20 | No matching PM roles | Official job feed checked; no matching product-management role. Germany eligibility must be checked for future openings. |
@@ -728,23 +804,38 @@ Companies without a verified matching role remain here for future checks. “PM 
 | [Peregrine](https://peregrine.ai) | [Careers / source](https://peregrine.ai) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Perplexity](https://www.perplexity.ai) | [Careers / source](https://jobs.ashbyhq.com/Perplexity) | 2026-12-06 | PM roles elsewhere | PM roles list US offices, London, or Belgrade. |
 | [Pheiron](https://www.pheiron.com) | [Careers / source](https://www.pheiron.com/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
+| [Photon Bridge](https://www.photonbridge.com) | [Careers / source](https://www.photonbridge.com/career) | 2026-12-17 | No matching PM roles | The Eindhoven Product Architect role is a photonics engineering position. |
+| [PhysicsX](https://www.physicsx.ai) | [Careers / source](https://job-boards.eu.greenhouse.io/physicsx) | 2026-12-17 | No matching PM roles | The Product team lists engineering and developer relations positions. No PM opening was listed. |
 | [Pinecone](https://www.pinecone.io/careers/) | [Careers / source](https://jobs.ashbyhq.com/pinecone) | 2026-12-06 | No matching PM roles | The current employer board lists no matching product-management role. |
 | [Plan A](https://plana.earth) | [Careers / source](https://plana.earth/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [PlanD](https://pland.app) | [Careers / source](https://pland.app) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Plato](https://www.plato.so) | [Careers / source](https://www.plato.so/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
+| [Pleias](https://pleias.ai) | [Careers / source](https://pleias.ai/careers) | 2026-12-17 | No matching PM roles | The Berlin-eligible Business Developer role is in sales. |
+| [PM MTF](https://computemarkets.eu) | [Careers / source](https://computemarkets.eu/) | 2026-12-17 | Unable to verify | PM MTF operates Compute Markets. The exchange site does not establish a complete vacancy list or German hiring terms. |
+| [Polar](https://www.polardc.com) | [Careers / source](https://www.polardc.com/careers) | 2026-12-17 | No matching PM roles | The vacancies cover power procurement and technical asset management. |
+| [Polarise](https://polarise.eu) | [Careers / source](https://polarise.jobs.personio.de/) | 2026-12-17 | No matching PM roles | Germany-remote roles include AI transformation, infrastructure engineering and sales. None is a PM position. |
+| [Polarnode](https://www.polarnode.fi) | [Careers / source](https://www.polarnode.fi/open-positions/) | 2026-12-17 | No matching PM roles | The careers page reports no open positions. |
+| [PoliCloud](https://www.policloud.com) | [Careers / source](https://www.policloud.com/) | 2026-12-17 | Unable to verify | The distributed cloud site provides no complete hiring list or German eligibility information. |
 | [Pollinations.AI](https://pollinations.ai) | [Careers / source](https://pollinations.ai) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Polyteia](https://www.polyteia.com) | [Careers / source](https://polyteia.jobs.personio.de/) | 2026-11-11 | No matching PM roles | Official job feed checked; no matching product-management role. Germany eligibility must be checked for future openings. |
 | [Poolside](https://poolside.ai/careers) | [Careers / source](https://jobs.ashbyhq.com/poolside) | 2026-12-06 | No matching PM roles | The current employer board lists no matching product-management role. |
 | [PraxiPal](https://praxipal.com) | [Careers / source](https://jobs.ashbyhq.com/praxipal) | 2026-12-06 | No matching PM roles | The current employer board lists no matching product-management role. |
+| [Prem AI](https://www.premai.io) | [Careers / source](https://premai.notion.site/Work-at-Prem-1d18c108ef078034b3c9df9101c42c3a) | 2026-12-17 | No matching PM roles | The hiring list covers research and infrastructure engineering. The product design listing is marked closed. |
 | [Prestatech](https://prestatech.com) | [Careers / source](https://prestatech.com) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
+| [Prima Mente](https://www.primamente.com) | [Careers / source](https://jobs.ashbyhq.com/Prima%20Mente) | 2026-12-17 | No matching PM roles | The only listing is a research talent pool in San Francisco and London. |
 | [Prime Intellect](https://www.primeintellect.ai) | [Careers / source](https://www.primeintellect.ai/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Project Q](https://project-q.ai/) | [Careers / source](https://project-q.jobs.personio.com/) | 2026-11-20 | No matching PM roles | The Hardware & Edge AI role is absent from the current careers feed. |
 | [promiseQ](https://www.promiseq.com) | [Careers / source](https://www.promiseq.com) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
+| [Pruna AI](https://www.pruna.ai) | [Careers / source](https://careers.pruna.ai/jobs) | 2026-12-17 | No matching PM roles | The four current vacancies include hybrid engineering in Munich and Paris. None is a PM position. |
+| [PulpoSemi](https://pulposemi.com) | [Careers / source](https://pulposemi.com) | 2026-12-17 | Unable to verify | The company site lists press and contact details but no hiring information. |
+| [Pure DC](https://puredc.com) | [Careers / source](https://puredc.com/careers) | 2026-12-17 | No matching PM roles | The 13 vacancies include a UK Head of Project Management role. None covers product management. |
+| [Q.ANT](https://qant.com) | [Careers / source](https://q-ant-gmbh.jobs.personio.com/) | 2026-12-17 | No matching PM roles | No PM vacancy appears on the current board for the photonic computing team. |
 | [Qdrant](https://qdrant.tech) | [Careers / source](https://qdrant.tech) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Rasa](https://rasa.com) | [Careers / source](https://jobs.ashbyhq.com/Rasa) | 2026-12-06 | No matching PM roles | The current employer board lists no matching product-management role. |
 | [re:cap](https://www.re-cap.com) | [Careers / source](https://jobs.ashbyhq.com/re-cap) | 2026-12-06 | No matching PM roles | The current employer board lists no matching product-management role. |
 | [RealRate](https://realrate.ai) | [Careers / source](https://realrate.ai/jobs) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Recare](https://recareai.com) | [Careers / source](https://recareai.com) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
+| [Remanence](https://www.remanencelabs.ai) | [Careers / source](https://jobs.ashbyhq.com/remanence) | 2026-12-17 | No matching PM roles | None of the 11 advertised positions covers product management. |
 | [Replit](https://replit.com/careers) | [Careers / source](https://jobs.ashbyhq.com/replit) | 2026-12-06 | No matching PM roles | The current employer board lists no matching product-management role. |
 | [Rhesis AI](https://www.rhesis.ai) | [Careers / source](https://www.rhesis.ai) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Root Global](https://www.rootglobal.io) | [Careers / source](https://jobs.ashbyhq.com/rootglobal) | 2026-12-06 | No matching PM roles | The current employer board lists no matching product-management role. |
@@ -752,27 +843,38 @@ Companies without a verified matching role remain here for future checks. “PM 
 | [Rulemapping](https://rulemapping.com) | [Careers / source](https://rulemapping.jobs.personio.com/) | 2026-11-20 | No matching PM roles | Official job feed checked; no matching product-management role. Germany eligibility must be checked for future openings. |
 | [SAIZ](https://www.saiz.io) | [Careers / source](https://www.saiz.io) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Salesforce](https://careers.salesforce.com/en/jobs/) | [Careers / source](https://careers.salesforce.com/en/jobs/) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
+| [Salience Labs](https://www.saliencelabs.ai) | [Careers / source](https://www.saliencelabs.ai/careers/) | 2026-12-17 | PM roles elsewhere | The Technical Product Manager opening lists hybrid work in the San Francisco Bay Area. |
 | [Sana](https://sanalabs.com/careers) | [Careers / source](https://sanalabs.com/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [SAP](https://www.sap.com) | [Careers / source](https://jobs.sap.com/en/jobs/?location=Berlin) | 2026-11-20 | Unable to verify | SAP marks the Industry Knowledge Graphs role as filled. A current replacement with Berlin eligibility could not be verified. |
+| [Sapience AI](https://www.sapienceai.eu) | [Careers / source](https://www.sapienceai.eu/company) | 2026-12-17 | No matching PM roles | The hiring section invites general introductions from infrastructure specialists and lists no specific vacancy. |
 | [Scavenger AI](https://scavenger-ai.com) | [Careers / source](https://scavenger-ai.com) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
+| [Semron](https://www.semron.com) | [Careers / source](https://semron.jobs.personio.com/) | 2026-12-17 | No matching PM roles | The advertised chip design and hardware positions do not include product management. |
 | [Sensmore](https://sensmore.ai) | [Careers / source](https://jobs.ashbyhq.com/sensmore) | 2026-12-06 | No matching PM roles | The current employer board lists no matching product-management role. |
 | [Seqana](https://seqana.com) | [Careers / source](https://seqana.com) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Sereact](https://sereact.ai) | [Careers / source](https://jobs.ashbyhq.com/sereact) | 2026-12-06 | PM roles elsewhere | The Product Manager internship lists a Stuttgart office. |
 | [ServiceNow](https://careers.servicenow.com/jobs/) | [Careers / source](https://careers.servicenow.com/jobs/) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
+| [Sesterce](https://www.sesterce.com) | [Careers / source](https://www.sesterce.com/careers) | 2026-12-17 | PM roles elsewhere | Director of Product Management and Principal Product Manager both require onsite work in San Francisco or Seattle. |
 | [Sharpist](https://www.sharpist.com) | [Careers / source](https://career.sharpist.com/) | 2026-11-11 | Unable to verify | Previous Product Lead URL returns 404; careers site remains available. |
+| [SiPearl](https://sipearl.com) | [Careers / source](https://careers.sipearl.com/jobs) | 2026-12-17 | No matching PM roles | The nine vacancies include a VP of Marketing role and technical openings. |
 | [Skyseed](https://skyseed.eco) | [Careers / source](https://skyseed.eco/jobs) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Smart Steel Technologies](https://smart-steel-technologies.com) | [Careers / source](https://smart-steel-technologies-gmbh.jobs.personio.de/) | 2026-11-20 | No matching PM roles | Official job feed checked; no matching product-management role. Germany eligibility must be checked for future openings. |
 | [SmartCloudFarming](https://smartcloudfarming.com) | [Careers / source](https://smartcloudfarming.com/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Solandeo](https://www.solandeo.com) | [Careers / source](https://www.solandeo.com) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Solda AI](https://www.solda.ai) | [Careers / source](https://www.solda.ai) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
+| [Solinide Photonics](https://solinide.com) | [Careers / source](https://careers.solinide.com/jobs) | 2026-12-17 | No matching PM roles | The four openings cover engineering, testing and office support. |
+| [Sparxity](https://www.sparxity.ai) | [Careers / source](https://sparxity.jobs.personio.com/) | 2026-12-17 | No matching PM roles | The two openings cover people operations and runtime engineering. |
 | [SPREAD](https://www.spread.ai) | [Careers / source](https://spread-gmbh.jobs.personio.de/) | 2026-11-20 | No matching PM roles | Official job feed checked; no matching product-management role. Germany eligibility must be checked for future openings. |
+| [Stability AI](https://stability.ai) | [Careers / source](https://job-boards.greenhouse.io/stabilityai) | 2026-12-17 | No matching PM roles | The board lists technical and creative work in North America. |
+| [Stanhope AI](https://www.stanhopeai.com) | [Careers / source](https://www.stanhopeai.com/) | 2026-12-17 | Unable to verify | The company site does not provide a complete list of roles or German hiring locations. |
 | [STARK](https://stark-defence.com) | [Careers / source](https://stark.jobs.personio.com/) | 2026-11-20 | No matching PM roles | Official job feed checked; no matching product-management role. Germany eligibility must be checked for future openings. |
+| [Start Campus](https://www.startcampus.pt) | [Careers / source](https://job-boards.greenhouse.io/startcampus) | 2026-12-17 | No matching PM roles | The three vacancies in Sines cover project documentation and building systems. |
 | [StratifAI](https://stratifai.de) | [Careers / source](https://stratifai.de) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Superduper](https://superduper.io) | [Careers / source](https://superduper.io) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Superhuman](https://superhuman.com) | [Careers / source](https://jobs.ashbyhq.com/superhuman%20platform%20inc) | 2026-12-06 | PM roles elsewhere | PM positions list US hubs or remote work limited to the US, Canada, and Latin America. |
 | [Synthflow](https://synthflow.ai) | [Careers / source](https://jobs.deel.com/synthflow-ai) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Taxforce](https://taxforce.ai) | [Careers / source](https://taxforce.ai) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [telli](https://www.telli.com) | [Careers / source](https://careers.telli.com/) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
+| [TensorX](https://tensorx.ai) | [Careers / source](https://tensorx.hirehive.com/) | 2026-12-17 | No matching PM roles | The Dublin listings cover engineering, data analysis and technical support. |
 | [Teraki](https://www.teraki.com) | [Careers / source](https://www.teraki.com/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [TextCortex](https://textcortex.com) | [Careers / source](https://textcortex.com) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Theo](https://www.hallotheo.de) | [Careers / source](https://hallotheo.softgarden.io/) | 2026-11-20 | No matching PM roles | The Data role’s application form is unavailable, and the current company board lists no product-management opening. |
@@ -785,6 +887,7 @@ Companies without a verified matching role remain here for future checks. “PM 
 | [Tupu](https://tupu.io) | [Careers / source](https://tupu.io) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Turbit](https://www.turbit.com) | [Careers / source](https://www.turbit.com) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Twain](https://www.twain.ai) | [Careers / source](https://www.ashbyhq.com/) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
+| [Ubitium](https://www.ubitium.com) | [Careers / source](https://join.com/companies/ubitium) | 2026-12-17 | No matching PM roles | The board lists two Karlsruhe engineering roles and a general application. |
 | [UltiHash](https://ultihash.io) | [Careers / source](https://ultihash.io) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Una Health](https://unahealth.de) | [Careers / source](https://unahealth.de) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Unframe](https://www.unframe.ai) | [Careers / source](https://job-boards.greenhouse.io/unframe) | 2026-11-20 | PM roles elsewhere | Open PM roles list Tel Aviv. |
@@ -792,12 +895,19 @@ Companies without a verified matching role remain here for future checks. “PM 
 | [UP42](https://up42.com) | [Careers / source](https://up42.com/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Uplane](https://uplane.ai) | [Careers / source](https://jobs.ashbyhq.com/uplane) | 2026-12-06 | No matching PM roles | The current employer board lists no matching product-management role. |
 | [Vaayu](https://www.vaayu.tech) | [Careers / source](https://www.vaayu.tech/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
+| [Vaire Computing](https://vaire.co) | [Careers / source](https://vaire.co/about) | 2026-12-17 | Unable to verify | The careers section describes the team but does not list current vacancies or eligible countries. |
 | [Vanilla Steel](https://vanillasteel.com) | [Careers / source](https://vanilla-steel-gmbh.jobs.personio.com/) | 2026-11-20 | No matching PM roles | Official job feed checked; no matching product-management role. Germany eligibility must be checked for future openings. |
 | [Vara](https://www.vara.ai) | [Careers / source](https://vara.jobs.personio.de/) | 2026-11-11 | No matching PM roles | Official job feed checked; no matching product-management role. Germany eligibility must be checked for future openings. |
 | [Vay](https://vay.io) | [Careers / source](https://vay.io/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Veeva Systems](https://www.veeva.com/) | [Careers / source](https://careers.veeva.com/) | 2026-11-11 | Unable to verify | Previous cLean OpenData URL redirects to general job search; replacement not verified. |
+| [Vensum Power](https://www.vensum.com) | [Careers / source](https://www.vensum.com/jobs/) | 2026-12-17 | No matching PM roles | The board lists technical leadership and laboratory work plus an open application. |
+| [Verda](https://verda.com) | [Careers / source](https://jobs.verda.com/jobs) | 2026-12-17 | No matching PM roles | The hiring board reports no current vacancies. |
+| [VSORA](https://vsora.com) | [Careers / source](https://vsora.com/careers/) | 2026-12-17 | Unable to verify | The employer links to an external recruiter. A complete company vacancy list could not be verified. |
 | [Watergenics](https://watergenics.tech) | [Careers / source](https://watergenics.tech) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
+| [WAYSCloud](https://wayscloud.eu) | [Careers / source](https://wayscloud.eu/) | 2026-12-17 | Unable to verify | The cloud platform site did not provide a complete hiring list or German employment terms. |
+| [Wayve](https://wayve.ai) | [Careers / source](https://jobs.ashbyhq.com/wayve) | 2026-12-17 | PM roles elsewhere | Staff Technical Product Manager, Robotaxi requires hybrid work in Sunnyvale, California. |
 | [Weaviate](https://weaviate.io/company/careers) | [Careers / source](https://jobs.ashbyhq.com/weaviate) | 2026-12-06 | No matching PM roles | The current employer board lists no matching product-management role. |
+| [Weflayr](https://weflayr.com) | [Careers / source](https://weflayr.com/careers/) | 2026-12-17 | No matching PM roles | The Paris openings are engineering roles. The company reports pre-seed funding. |
 | [Weights & Biases](https://wandb.ai/site/careers) | [Careers / source](https://wandb.ai/site/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Wonderful](https://www.wonderful.ai) | [Careers / source](https://www.wonderful.ai/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Workist](https://workist.com) | [Careers / source](https://workist-gmbh.jobs.personio.de/) | 2026-11-20 | No matching PM roles | Official job feed checked; no matching product-management role. Germany eligibility must be checked for future openings. |
@@ -805,3 +915,4 @@ Companies without a verified matching role remain here for future checks. “PM 
 | [YGO](https://www.ygo-trips.com) | [Careers / source](https://www.ygo-trips.com/careers) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [YUKKA Lab](https://www.yukkalab.com) | [Careers / source](https://www.yukkalab.com) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
 | [Zebracat](https://www.zebracat.ai) | [Careers / source](https://www.zebracat.ai) | 2026-11-11 | Unable to verify | Careers/site checked; a complete current job list could not be verified. Germany eligibility unresolved. |
+| [ZML](https://zml.ai) | [Careers / source](https://zml.ai/) | 2026-12-17 | Unable to verify | The compiler site does not provide a complete list of vacancies or eligible hiring countries. |

@@ -4,7 +4,7 @@
 
 <br>
 
-🔎 A directory of 246 active AI/ML companies with a headquarters, office, or substantial operating team in Berlin. Browse by industry to find what each company does, its team size, disclosed funding, and job links.
+🔎 A directory of 248 active AI/ML companies with a headquarters, office, or substantial operating team in Berlin. Browse by industry to find what each company does, its team size, disclosed funding, and job links.
 
 I started this list while looking for AI startups that were harder to find on LinkedIn than larger scaleups. As a Product Manager, I also wanted one place to check current PM openings.
 
@@ -12,7 +12,7 @@ The directory excludes pre-seed-only companies, closed businesses, absorbed bran
 
 <br>
 
-Directory reviewed: 21 August 2026 · Latest addition checked: 11 November 2026 · Shared company details synchronized with the jobs tracker: 10 December 2026.
+Directory reviewed: 21 August 2026 · Latest additions checked: 17 December 2026 · Shared company details synchronized with the jobs tracker: 17 December 2026.
 
 Curated by Gleb Melnikov. Reach me on [LinkedIn](https://www.linkedin.com/in/melnikovgleb/) or [X/Twitter](https://x.com/hleb_gleb_) with questions or corrections.
 
@@ -24,7 +24,9 @@ Curated by Gleb Melnikov. Reach me on [LinkedIn](https://www.linkedin.com/in/mel
 
 | List | What it covers |
 | --- | --- |
-| [AI PM roles in Germany](AI_PM_ROLES_IN_GERMANY.md) | The single jobs tracker: 98 roles across 51 companies, covering local, Germany-remote, EMEA-remote, and global-remote work. Many employers are not Berlin startups; see that file's inclusion note. |
+| [AI PM roles in Germany](AI_PM_ROLES_IN_GERMANY.md) | The single jobs tracker: 101 roles across 53 companies, covering local, Germany-remote, EMEA-remote, and global-remote work. Many employers are not Berlin startups; see that file's inclusion note. |
+
+[Europe’s Compute 100](#europe-compute-100) covers 15 countries. Browse the full registry by headquarters country.
 
 ## How to read an entry
 
@@ -41,12 +43,12 @@ Curated by Gleb Melnikov. Reach me on [LinkedIn](https://www.linkedin.com/in/mel
 
 ## Browse by industry
 
-- [Foundation models, AI infrastructure and developer tools](#foundation-models-ai-infrastructure-and-developer-tools) · 33
+- [Foundation models, AI infrastructure and developer tools](#foundation-models-ai-infrastructure-and-developer-tools) · 34
 - [Enterprise software, data and workflow automation](#enterprise-software-data-and-workflow-automation) · 26
 - [Voice AI, customer experience and sales](#voice-ai-customer-experience-and-sales) · 16
 - [Finance, legal, compliance and cybersecurity](#finance-legal-compliance-and-cybersecurity) · 23
 - [Health, care and life sciences](#health-care-and-life-sciences) · 32
-- [Industrial AI, manufacturing and robotics](#industrial-ai-manufacturing-and-robotics) · 21
+- [Industrial AI, manufacturing and robotics](#industrial-ai-manufacturing-and-robotics) · 22
 - [Climate, energy, agriculture and environmental intelligence](#climate-energy-agriculture-and-environmental-intelligence) · 30
 - [Mobility, logistics, geospatial and space](#mobility-logistics-geospatial-and-space) · 13
 - [Retail, media, creative tools and consumer AI](#retail-media-creative-tools-and-consumer-ai) · 26
@@ -80,10 +82,10 @@ Job counts can go out of date quickly. Check the linked careers page before appl
   👥 11–50 · 💰 Seed, €5m (2025) · 💼 ~[openings](https://www.linkedin.com/jobs/search/?keywords=ai%20coustics&location=Berlin%2C%20Germany)
 
 **[Akhetonics](https://akhetonics.com)**: All-optical processors designed to run AI and general computing workloads with light.<br>
-  👥 ~46 · 💰 Seed, €6m (2024)
+  👥 ~46 · 💰 Seed, €6m (2024) · 💼 [2](https://akhetonics-gmbh.jobs.personio.de/)
 
 **[Aleph Alpha](https://aleph-alpha.com)**: Sovereign enterprise language models and explainable generative-AI systems.<br>
-  👥 ~328 · 💰 Strategic Series B, >€500m (2023); Cohere merger announced, not completed · 💼 [4](https://jobs.ashbyhq.com/AlephAlpha)
+  👥 ~328 · 💰 Strategic Series B, >€500m (2023); Cohere merger announced, not completed · 💼 [5](https://jobs.ashbyhq.com/AlephAlpha)
 
 **[anabrid](https://anabrid.com)**: Analog computing hardware and software for efficient scientific and AI workloads.<br>
   👥 ~20 · 💰 Seed / public deep-tech funding
@@ -98,7 +100,7 @@ Job counts can go out of date quickly. Check the linked careers page before appl
   👥 1,250+ · 💰 [Series F, $200m (2022)](https://www.dataiku.com/blog/dataiku-investors) · 💼 [15](https://job-boards.greenhouse.io/dataiku)
 
 **[DeepL](https://www.deepl.com)**: Neural machine translation, writing assistance, and enterprise language AI.<br>
-  👥 ~1,525 · 💰 Growth round, $300m (2024) · 💼 [7](https://jobs.ashbyhq.com/DeepL)
+  👥 ~1,525 · 💰 Growth round, $300m (2024) · 💼 [6](https://jobs.ashbyhq.com/DeepL)
 
 **[deepset](https://www.deepset.ai)**: Enterprise platform for building production NLP, search, and agentic AI systems.<br>
   👥 ~84 · 💰 Series B, $30m (2022) · 💼 [4](https://jobs.ashbyhq.com/deepsetai)
@@ -125,10 +127,13 @@ Job counts can go out of date quickly. Check the linked careers page before appl
   👥 ~14 · 💰 Seed, $4m (2024)
 
 **[Mistral AI](https://mistral.ai)**: Frontier language models, developer tools, AI assistants, and infrastructure for enterprise and sovereign AI deployments.<br>
-  👥 1,000+ · 💰 [Series C, €1.7bn at an €11.7bn post-money valuation (2025)](https://mistral.ai/fr/news/mistral-ai-raises-1-7-b-to-accelerate-technological-progress-with-ai/) · 💼 [237](https://jobs.ashbyhq.com/mistral.ai)
+  👥 1,000+ · 💰 [Series C, €1.7bn at an €11.7bn post-money valuation (2025)](https://mistral.ai/fr/news/mistral-ai-raises-1-7-b-to-accelerate-technological-progress-with-ai/) · 💼 [296](https://jobs.ashbyhq.com/mistral.ai)
 
 **[n8n](https://n8n.io)**: Workflow-automation platform combining integrations, code, and AI agents.<br>
   👥 260+ · 💰 [Series C, $180m; $240m total funding (2025)](https://blog.n8n.io/series-c/) · 💼 [87](https://jobs.ashbyhq.com/n8n)
+
+**[Nebius](https://nebius.com)**: Provides GPU clusters, storage, networking and inference services for training and running AI models. Its engineering team works from several offices, including [Berlin](https://careers.nebius.com/job?gh_jid=4558219101).<br>
+  👥 1,500+ · 💰 [Public company (NASDAQ: NBIS)](https://nebius.com/investor-hub) · 💼 [328](https://careers.nebius.com/)
 
 **[Nota AI](https://www.nota.ai)**: Model-compression and edge-AI optimization software for constrained hardware.<br>
   👥 201–500 · 💰 Series C, $19.9m (2023) · 💼 ~[openings](https://www.linkedin.com/jobs/search/?keywords=Nota%20AI&location=Berlin%2C%20Germany)
@@ -495,6 +500,9 @@ Job counts can go out of date quickly. Check the linked careers page before appl
 **[Andercore](https://www.andercore.com)**: AI-native procurement and supply-chain platform for industrial materials.<br>
   👥 51–200 · 💰 [Series B, $40m (2026)](https://www.andercore.com/press/andercore-secures-40m-series-b-for-ai-driven-industrial-trade-platform) · 💼 [27](https://jobs.ashbyhq.com/andercore)
 
+**[CuspAI](https://cusp.ai)**: Its [team in Berlin](https://cusp.ai/blog/a-year-at-the-cusp-2025/) helps design materials for carbon capture and other industrial applications using AI.<br>
+  👥 [51–200](https://www.linkedin.com/company/cusp-ai/) · 💰 [Series B, $450m (2026)](https://cusp.ai/blog/launching-our-ai-materials-foundry-and-450-million-series-b/) · 💼 [27](https://jobs.ashbyhq.com/cuspai)
+
 **[Deltia](https://www.deltia.ai)**: Computer vision and AI copilots for improving assembly-line productivity and quality.<br>
   👥 11–50 · 💰 Seed, €4.5m (2024)
 
@@ -851,6 +859,35 @@ Job counts can go out of date quickly. Check the linked careers page before appl
 
 **[Polyteia](https://www.polyteia.com)**: Data and AI decision platform for municipalities and public administrations.<br>
   👥 ~16 · 💰 Seed, €5m (2023) · 💼 [0](https://polyteia.jobs.personio.de/)
+
+<a id="europe-compute-100"></a>
+
+## Europe’s Compute 100
+
+This registry groups companies by headquarters country as shown in Sonny Sood’s *Europe’s Compute 100* ([Enta Research](https://entacompute.com), Paper 02, 16 December 2026). It covers 100 companies in 15 countries. Only companies that meet the Berlin criteria count toward the directory total.
+
+The 17 December check found eligible roles at [Axelera AI](AI_PM_ROLES_IN_GERMANY.md#axelera-ai), [Mistral AI](AI_PM_ROLES_IN_GERMANY.md#mistral-ai) and [Nebius](AI_PM_ROLES_IN_GERMANY.md#nebius). The [company watchlist](AI_PM_ROLES_IN_GERMANY.md#company-watchlist) records the hiring sources and results for the other 97 companies.
+
+<details>
+<summary>Browse all 100 companies by headquarters country</summary>
+
+- **Austria (2)** [Cortecs](https://cortecs.ai) · [Ora Computing](https://www.oracomputing.com)
+- **Cyprus (1)** [PM MTF](https://computemarkets.eu)
+- **Finland (3)** [Polarnode](https://www.polarnode.fi) · [Vensum Power](https://www.vensum.com) · [Verda](https://verda.com)
+- **France (20)** [AMI Labs](https://amilabs.xyz) · [Arago](https://www.arago.inc) · [Arlequin AI](https://arlq.ai) · [Bioptimus](https://www.bioptimus.com) · [Eclairion](https://eclairion.com) · [FlexAI](https://flex.ai) · [H Company](https://hcompany.ai) · [Kog](https://www.kog.ai) · [Kyutai](https://kyutai.org) · [LightOn](https://www.lighton.ai) · [Mistral AI](https://mistral.ai) · [MountAIn](https://www.mountainedge.ai) · [Pleias](https://pleias.ai) · [PoliCloud](https://www.policloud.com) · [Remanence](https://www.remanencelabs.ai) · [Sesterce](https://www.sesterce.com) · [SiPearl](https://sipearl.com) · [VSORA](https://vsora.com) · [Weflayr](https://weflayr.com) · [ZML](https://zml.ai)
+- **Germany (16)** [Akhetonics](https://akhetonics.com) · [AKI.IO](https://aki.io) · [Aleph Alpha](https://aleph-alpha.com) · [Black Forest Labs](https://bfl.ai) · [Black Semiconductor](https://blacksemiconductor.de) · [Daisytuner](https://daisytuner.com) · [DeepL](https://www.deepl.com) · [Genesis Cloud](https://www.linkedin.com/company/genesiscloud/) · [Lyceum](https://lyceum.technology) · [Melious](https://melious.ai) · [Polarise](https://polarise.eu) · [Pruna AI](https://www.pruna.ai) · [Q.ANT](https://qant.com) · [Semron](https://www.semron.com) · [Sparxity](https://www.sparxity.ai) · [Ubitium](https://www.ubitium.com)
+- **Ireland (3)** [Echelon](https://echelon-dc.com) · [PulpoSemi](https://pulposemi.com) · [TensorX](https://tensorx.ai)
+- **Italy (2)** [Clastix](https://clastix.io) · [Domyn](https://www.domyn.com)
+- **Luxembourg (1)** [Sapience AI](https://www.sapienceai.eu)
+- **Netherlands (8)** [Axelera AI](https://axelera.ai) · [Euclyd](https://www.euclyd.ai) · [Leafcloud](https://www.leaf.cloud) · [Nebius](https://nebius.com) · [Nebul](https://nebul.com) · [nLighten](https://www.nlighten.com) · [Nosana](https://www.nosana.com) · [Photon Bridge](https://www.photonbridge.com)
+- **Norway (1)** [WAYSCloud](https://wayscloud.eu)
+- **Portugal (1)** [Start Campus](https://www.startcampus.pt)
+- **Spain (3)** [iPronics](https://ipronics.com) · [Multiverse Computing](https://multiversecomputing.com) · [Openchip](https://openchip.com)
+- **Sweden (4)** [Embedl](https://embedl.ai) · [evroc](https://evroc.com) · [Optio](https://www.optioinvest.com) · [Solinide Photonics](https://solinide.com)
+- **Switzerland (4)** [Compute Desk](https://www.computedesk.com) · [Hivenet](https://www.hivenet.com) · [Jua](https://jua.ai) · [Prem AI](https://www.premai.io)
+- **United Kingdom (31)** [AtlasEdge](https://atlasedge.com) · [Basecamp Research](https://www.basecamp-research.com) · [Callosum](https://www.callosum.com) · [Civo](https://www.civo.com) · [CUDO Compute](https://www.cudocompute.com) · [CuspAI](https://cusp.ai) · [Doubleword](https://www.doubleword.ai) · [Enta Compute](https://entacompute.com) · [Fractile](https://fractile.com) · [Frontier Computing](https://frontier.site) · [Gensyn](https://www.gensyn.ai) · [Hyperstack](https://www.hyperstack.cloud) · [Ineffable Intelligence](https://www.ineffable.ai) · [Inherent](https://inherentlabs.ai) · [Latent Labs](https://www.latentlabs.com) · [Literal Labs](https://www.literal-labs.ai) · [Lumai](https://lumai.ai) · [Northflank](https://northflank.com) · [Nscale](https://www.nscale.com) · [OLIX](https://olix.com) · [Optalysys](https://optalysys.com) · [Ori](https://radiant.co/ori) · [PhysicsX](https://www.physicsx.ai) · [Polar](https://www.polardc.com) · [Prima Mente](https://www.primamente.com) · [Pure DC](https://puredc.com) · [Salience Labs](https://www.saliencelabs.ai) · [Stability AI](https://stability.ai) · [Stanhope AI](https://www.stanhopeai.com) · [Vaire Computing](https://vaire.co) · [Wayve](https://wayve.ai)
+
+</details>
 
 <a id="explicit-exclusions"></a>
 
